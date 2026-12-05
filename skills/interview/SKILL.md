@@ -32,7 +32,7 @@ Who runs it: the orchestrator when one is running (once, at product level); the 
 5. Whatever those answers open up (contract shape, rollout, data migration…).
 
 ## Facts are yours
-Anything the code, docs or tools can answer, look up yourself. Ask the owner only for decisions.
+Anything the code, docs or tools can answer, look up yourself. Read the repo's `AGENTS.md` before asking for setup, verify commands or known traps; ask the owner only for decisions.
 
 ## When to stop
 Stop when an answer would no longer change the plan. Then post a compact summary (goal, scope, acceptance, non-goals, decisions) and ask one last question: "Is this right?" Act only after a yes.

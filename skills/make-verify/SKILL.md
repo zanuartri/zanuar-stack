@@ -9,6 +9,8 @@ Unit tests prove functions. A verify map proves the app does what a user sees. W
 
 ## Policy: optional
 
+`AGENTS.md` is the entry point for setup and verify commands; `verify/` holds the feature recipes.
+
 - The **reviewer** runs the matching feature recipe when the repo has `verify/` **and** the ticket changes user-facing behavior, or when the owner asks.
 - Ordinary tickets stay **unit tests + typecheck + lint**.
 - The **manager** creates the map, as its own ticket, when the owner asks or when user-facing tickets keep landing with no way to prove them.
@@ -20,7 +22,7 @@ Never run against production or live systems, real money, wallets, payment provi
 ## 1. Read the repo, ask only what you can't see
 
 - **Surface**: web UI, CLI, service/API, desktop, library? Pick the primary one, note the rest.
-- **Run**: the repo's own start command, ports, env vars, seed data, auth.
+- **Run**: the start command and setup from `AGENTS.md`; ports, env vars, seed data, auth.
 - **Drive**: existing harnesses first (browser tests, scripts, HTTP calls), then a generic one: a browser for web, a shell or PTY for CLI, plain HTTP for services.
 - **Observe**: screenshots, UI snapshots, stdout/stderr/exit codes, response bodies, stored state.
 - **Isolate**: can a second copy run with its own port and data dir? If not, say so.

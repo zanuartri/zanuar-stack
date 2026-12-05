@@ -59,7 +59,7 @@ Goal:       what this repo changes and why
 Contract:   the shared interface (API shape, event, config key), identical text in every brief that touches it
 Order:      lands before/after <repo>; what to wait for before starting
 Acceptance: observable checks
-Verify:     commands that prove them
+Verify:     the repo's AGENTS.md verify commands that prove them
 Non-goals:  what stays untouched
 Report:     how to reach the orchestrator (adapter command)
 ```
