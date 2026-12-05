@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.10.0]
+
+### Added
+- `AGENTS.md` as the repo entry point for coding agents: setup, verify, known traps, conventions and install links.
+
+### Changed
+- `reviewer` reruns only focused checks (lint, typecheck, diff-related tests) under a hard budget and ends with an explicit verdict.
+- `worker` reads `AGENTS.md`, confirms its worktree, runs setup when dependencies are missing and commits before reporting.
+- `manager` gates dispatch on `AGENTS.md`, passes worker evidence to the reviewer and records a `Lessons` line after each FIX round.
+- `orchestrator`, `interview` and `make-verify` look up setup and verify commands in `AGENTS.md`.
+
 ## [0.9.0]
 
 ### Added
